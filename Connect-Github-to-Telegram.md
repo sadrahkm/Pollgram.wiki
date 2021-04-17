@@ -14,9 +14,7 @@ Then from Settings/Secrets in our github repository, I created two keys are call
 
 **token: <bot_token>**
 
-Then I went to "Actions" section in our github repository and created a new workflow and pasted lines of [this file]
-
-(https://github.com/GokulDas027/TelegramBridge/blob/master/main.yaml) into `yml` file.
+Then I went to "Actions" section in our github repository and created a new workflow and pasted lines of [this file](https://github.com/GokulDas027/TelegramBridge/blob/master/main.yaml) into `yml` file.
 
 Notice that you must add your telegram bot to your channel (or group) and promote him to admin.
 
