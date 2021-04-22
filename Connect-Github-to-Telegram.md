@@ -4,7 +4,9 @@
 First of all I created a new channel for our team in Telegram.
 I used this [TelegramBridge](https://github.com/GokulDas027/TelegramBridge) service in order to connect our Github to Telegram. In its github repo description, has been said that we must create a BotFather in Telegram. I created a bot and got its ID from Telegram API getupdates. (when you create a bot in Telegram, it gives a token that you must use in next steps).
 
-You must replace your BOT_TOKEN with `<YourBOTToken>` in the below line to get id of your channel (or group or private chat):
+Then add your Bot into your channel.
+
+To get your channel id you must replace your BOT_TOKEN with `<YourBOTToken>` in the below line:
 
 `https://api.telegram.org/bot<YourBOTToken>/getUpdates`
 
