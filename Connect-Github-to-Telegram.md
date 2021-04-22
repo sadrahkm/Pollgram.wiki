@@ -6,7 +6,7 @@ I used this [TelegramBridge](https://github.com/GokulDas027/TelegramBridge) serv
 
 Notice that you must add your telegram bot to your channel (or group) and promote him to admin.
 
-To get your channel id you must replace `<YourBOTToken>` with your BOT_TOKEN in the below line:
+To get your channel id you must replace `<YourBOTToken>` in the below line with your BOT_TOKEN:
 
 `https://api.telegram.org/bot<YourBOTToken>/getUpdates`
 
